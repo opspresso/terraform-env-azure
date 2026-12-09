@@ -26,6 +26,7 @@ jobs:
           - dmz/3-domain
           - dmz/8-runway-target
           - dmz/8-forge-desktop
+          - dmz/8-compute-observability
           - dmz/8-agentops-login
     defaults:
       run:

@@ -13,6 +13,7 @@ Agent Runway와 그 설치 계정 opspresso(`396608815058`)의 리소스는 [ter
 | [3-domain](../dmz/3-domain/README.md) | Azure DNS zone `dmz.rovr.dev`. opspresso `rovr.dev`가 위임한다 |
 | [8-runway-target](../dmz/8-runway-target/README.md) | Agent Runway 계정 `clush-azure`와 환경 `dmz`의 `vmss` target: VNet·subnet, Variable Key Vault, bundle Storage, Front Door profile, Entra 앱 2개(federated credential)와 역할 |
 | [8-forge-desktop](../dmz/8-forge-desktop/README.md) | Agent Forge 개발자 데스크톱 기반: VNet·NAT Gateway, AVD workspace·개인 host pool·app group·scaling plan, Compute Gallery, Azure Policy, 그룹 `DevDesktop-Users`, Entra 앱 `agent-forge-desktop`(federated credential)과 역할 |
+| [8-compute-observability](../dmz/8-compute-observability/README.md) | EKS가 Forge VM과 Runway VMSS의 직렬 부팅 로그와 플랫폼 지표를 읽는 전용 관리 ID 및 역할 |
 
 `images/`에는 Packer 이미지 template이 있습니다. [dev-desktop-win10](../images/dev-desktop-win10/README.md)은 `8-forge-desktop`의 gallery에 Windows 10 개발자 데스크톱 이미지를 게시합니다.
 
